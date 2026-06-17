@@ -1,0 +1,7 @@
+# 底层通用库（提供下载 + 指纹匹配）。可从源码安装，或把其 music_to_bili 包放入 PYTHONPATH。
+# Music_to_BiliVedio
+numpy
+scipy
+librosa
+requests
+# 另需系统安装 ffmpeg
