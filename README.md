@@ -1,4 +1,4 @@
-"# RandomDance_to_BiliVedio
+## RandomDance_to_BiliVedio
 
 > 随舞（宅舞）音频自动溯源：把成千上万个随机舞蹈音频片段，逐一在 Bilibili 上找到来源视频与精确时间段，再统一汇总进人工审核池。
 
@@ -34,9 +34,9 @@
 
 ## 可选大模型辅助匹配
 
-# 大模型兜底搜索（可选）：仅在常规搜索找不到足够候选时调用。
-# 在./randomdance/config.py 中 开启ENABLE_LLM_SEARCH = True
-# 需要则自行填入你的服务地址与密钥
+- **大模型兜底搜索（可选）：仅在常规搜索找不到足够候选时调用。**
+- **在./randomdance/config.py 中 开启ENABLE_LLM_SEARCH = True**
+- **需要则自行填入你的服务地址与密钥**
 
 ## 安装
 
